@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Service Area — Help Me Gator | Web Design in Northeast &amp; Mid-Michigan</title>
-  <meta name="description" content="Help Me Gator builds websites for businesses anywhere — and local businesses in Northeast and Mid-Michigan get a free in-person consultation and on-site photography. Based in Prescott, MI.">
+  <meta name="description" content="Help Me Gator builds websites for businesses anywhere, and serves Northeast and Mid-Michigan in person. Businesses within about 20 miles of Prescott get a free on-site consultation and business photography; farther out for a travel charge.">
   <link rel="canonical" href="https://helpmegator.com/service-area.html">
 
   <!-- Icons -->
@@ -19,14 +19,14 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Help Me Gator">
   <meta property="og:title" content="Service Area — Help Me Gator">
-  <meta property="og:description" content="We build websites for businesses anywhere. Local businesses in Northeast and Mid-Michigan get a free in-person consultation and real photos of their business.">
+  <meta property="og:description" content="We build websites for businesses anywhere. Within about 20 miles of Prescott, the in-person consultation and real photos of your business come free.">
   <meta property="og:url" content="https://helpmegator.com/service-area.html">
   <meta property="og:image" content="https://helpmegator.com/assets/icons/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Service Area — Help Me Gator">
-  <meta name="twitter:description" content="Websites for businesses anywhere. Local businesses get a free in-person consultation and on-site photography.">
+  <meta name="twitter:description" content="Websites for businesses anywhere. Within about 20 miles of Prescott, the in-person consultation and on-site photography come free.">
   <meta name="twitter:image" content="https://helpmegator.com/assets/icons/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@
     "url": "https://helpmegator.com/",
     "image": "https://helpmegator.com/assets/icons/og-image.png",
     "logo": "https://helpmegator.com/assets/logo-main.png",
-    "description": "Custom websites and web applications built by hand, delivered on time, and priced honestly. Local businesses in Northeast and Mid-Michigan receive a free in-person consultation and on-site photography.",
+    "description": "Custom websites and web applications built by hand, delivered on time, and priced honestly. Businesses within about 20 miles of Prescott receive a free on-site consultation and business photography.",
     "telephone": "+1-989-314-0611",
     "email": "gator@helpmegator.com",
     "priceRange": "$$",
@@ -70,19 +70,29 @@
     "makesOffer": [
       {
         "@type": "Offer",
-        "name": "Free in-person consultation for local businesses",
-        "description": "Businesses in our Northeast and Mid-Michigan service area get an on-site consultation at no charge and no obligation.",
+        "name": "Free in-person consultation",
+        "description": "An on-site consultation at your business at no charge and no obligation, free within about 20 miles of Prescott, Michigan. Available farther out for a stated travel charge.",
         "price": "0",
         "priceCurrency": "USD",
-        "eligibleRegion": { "@type": "AdministrativeArea", "name": "Northeast and Mid-Michigan" }
+        "eligibleRegion": {
+          "@type": "GeoCircle",
+          "name": "Within 20 miles of Prescott, Michigan",
+          "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 44.1897, "longitude": -84.0611 },
+          "geoRadius": "32187"
+        }
       },
       {
         "@type": "Offer",
-        "name": "On-site business photography for local businesses",
-        "description": "We photograph your shop, team, work, or products in person and use those photos in your website, at no additional charge.",
+        "name": "On-site business photography",
+        "description": "We photograph your shop, team, work, or products in person and build those images into your website. Free within about 20 miles of Prescott, Michigan; available farther out for a stated travel charge.",
         "price": "0",
         "priceCurrency": "USD",
-        "eligibleRegion": { "@type": "AdministrativeArea", "name": "Northeast and Mid-Michigan" }
+        "eligibleRegion": {
+          "@type": "GeoCircle",
+          "name": "Within 20 miles of Prescott, Michigan",
+          "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 44.1897, "longitude": -84.0611 },
+          "geoRadius": "32187"
+        }
       }
     ]
   }
@@ -129,7 +139,7 @@
       <div class="section-head center reveal">
         <span class="eyebrow">Local Business Perks</span>
         <h2>What you get for being down the road</h2>
-        <p>No catch and no extra charge. If you're in one of the counties below, these are simply part of the job.</p>
+        <p>If you're close to us, these are simply part of the job — no catch, no upsell, and nothing added to your invoice for them.</p>
       </div>
 
       <div class="perk-grid">
@@ -148,6 +158,12 @@
       <div class="perk-note reveal">
         <p><strong>Why this matters more than it sounds.</strong> Stock photography is the fastest way to make a real business look fake. Visitors can't always name what's off, but they feel it — and they trust the site less. Real photos of a real place fix that instantly, and they're one of the few things a web designer three states away can't give you at any price.</p>
       </div>
+
+      <div class="radius-band reveal">
+        <h3>Both are free within about 20 miles of Prescott</h3>
+        <p>That covers nearly all of Ogemaw County and much of Arenac and western Iosco — <strong>West Branch, Rose City, Sterling, Standish, Omer, Turner, Twining, Whittemore, Hale, Alger, Skidway Lake, Lupton, Selkirk, National City, Bentley, Maple Ridge</strong> and the towns around them.</p>
+        <p>Farther out than that, we'll still come to you — there's just a travel charge on top, and we'll tell you exactly what it is before we go anywhere. No surprise line items.</p>
+      </div>
     </div>
   </section>
 
@@ -157,7 +173,7 @@
       <div class="section-head center reveal">
         <span class="eyebrow">Where We Work</span>
         <h2>Based in Prescott. Serving Northeast &amp; Mid-Michigan.</h2>
-        <p>These are the counties within about an hour of us — if you're here, the in-person consultation and photography are on the house.</p>
+        <p>We take work from every county below. The free in-person visit covers roughly the first 20 miles of it; past that we'll still make the trip for a straightforward travel charge.</p>
       </div>
 
       <div class="area-grid">

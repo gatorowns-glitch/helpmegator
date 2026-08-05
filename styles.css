@@ -833,6 +833,20 @@ img { max-width: 100%; display: block; }
 .perk-note p { color: var(--text-soft); font-size: 1rem; }
 .perk-note strong { color: var(--navy); }
 
+.radius-band {
+  margin-top: 24px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: var(--radius-lg);
+  padding: 30px 34px;
+  box-shadow: var(--shadow-sm);
+}
+.radius-band h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 12px; }
+.radius-band p { color: var(--text-soft); font-size: 1rem; }
+.radius-band p + p { margin-top: 12px; }
+.radius-band strong { color: var(--navy); }
+
 .anywhere-band {
   background: linear-gradient(120deg, var(--navy) 0%, #1d3253 100%);
   border-radius: var(--radius-lg);
