@@ -743,6 +743,51 @@ img { max-width: 100%; display: block; }
 }
 .footer-bottom .tagline { color: var(--green-bright); font-weight: 700; }
 
+/* ---------- Service area ---------- */
+.service-area { background: var(--cream); }
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.area-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+}
+.area-card h3 {
+  color: var(--navy);
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+.area-card p {
+  color: var(--text-soft);
+  font-size: .9rem;
+  line-height: 1.6;
+}
+.area-note {
+  margin-top: 34px;
+  text-align: center;
+  color: var(--text-soft);
+  font-size: 1rem;
+}
+.area-note a { color: var(--green); font-weight: 700; text-decoration: none; }
+.area-note a:hover { text-decoration: underline; }
+
+/* ---------- Footer address ---------- */
+.footer-address {
+  margin-top: 18px;
+  font-style: normal;
+  font-size: .92rem;
+  line-height: 1.7;
+  color: var(--text-on-dark);
+}
+.footer-address a { color: var(--green-bright); text-decoration: none; }
+.footer-address a:hover { text-decoration: underline; }
+
 /* ---------- Reveal animation ---------- */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.visible { opacity: 1; transform: none; }
@@ -758,6 +803,7 @@ img { max-width: 100%; display: block; }
   .services-grid { grid-template-columns: 1fr 1fr; }
   .process-grid { grid-template-columns: 1fr 1fr; }
   .stat-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
+  .area-grid { grid-template-columns: 1fr 1fr; }
   .contact-wrap { grid-template-columns: 1fr; }
   .contact-info { position: static; }
   .footer-grid { grid-template-columns: 1fr; gap: 34px; }
@@ -783,6 +829,7 @@ img { max-width: 100%; display: block; }
   .nav-links .btn { margin-top: 8px; justify-content: center; width: 100%; }
   .nav-toggle { display: block; }
   .services-grid, .process-grid { grid-template-columns: 1fr; }
+  .area-grid { grid-template-columns: 1fr; }
   .next-grid { grid-template-columns: 1fr; }
   .hosting-callout { padding: 32px 26px; }
   .callout-head { flex-direction: column; align-items: flex-start; gap: 20px; }

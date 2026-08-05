@@ -32,6 +32,50 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Local business structured data (NAP + service area) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://helpmegator.com/#business",
+    "name": "Help Me Gator",
+    "url": "https://helpmegator.com/",
+    "image": "https://helpmegator.com/assets/icons/og-image.png",
+    "logo": "https://helpmegator.com/assets/logo-main.png",
+    "description": "Custom websites and web applications built by hand, delivered on time, and priced honestly.",
+    "telephone": "+1-989-314-0611",
+    "email": "gator@helpmegator.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Prescott",
+      "addressRegion": "MI",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "Ogemaw County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Arenac County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Iosco County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Roscommon County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Gladwin County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Oscoda County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Bay County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Midland County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Clare County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Alcona County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Crawford County, Michigan" },
+      { "@type": "AdministrativeArea", "name": "Montmorency County, Michigan" }
+    ],
+    "knowsAbout": [
+      "Web design",
+      "Web development",
+      "Custom web applications",
+      "E-commerce websites",
+      "Website hosting"
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -318,6 +362,70 @@
     </div>
   </section>
 
+  <!-- ============ SERVICE AREA ============ -->
+  <section id="service-area" class="section service-area">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Where We Work</span>
+        <h2>Based in Prescott. Serving Northeast &amp; Mid-Michigan.</h2>
+        <p>We're local, so we can meet face to face — and because the work happens online, we build for businesses anywhere. If you're in one of these counties, we're right down the road.</p>
+      </div>
+
+      <div class="area-grid">
+        <div class="area-card reveal">
+          <h3>Ogemaw County</h3>
+          <p>West Branch, Rose City, Prescott, Lupton, Skidway Lake, Selkirk, Maple Ridge, Damon</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Arenac County</h3>
+          <p>Standish, Sterling, Omer, Au Gres, Twining, Turner, Alger, Bentley, Rhodes</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Iosco County</h3>
+          <p>Tawas City, East Tawas, Oscoda, Hale, Whittemore, National City, Au Sable, Wilber</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Roscommon County</h3>
+          <p>Roscommon, St. Helen, Houghton Lake, Prudenville, Higgins Lake</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Gladwin County</h3>
+          <p>Gladwin, Beaverton, Secord, Butman, Meredith</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Oscoda County</h3>
+          <p>Mio, Fairview, Luzerne, Comins</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Bay County</h3>
+          <p>Bay City, Pinconning, Linwood, Auburn, Kawkawlin</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Midland County</h3>
+          <p>Midland, Sanford, Coleman</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Clare County</h3>
+          <p>Harrison, Clare, Farwell, Temple</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Alcona County</h3>
+          <p>Lincoln, Harrisville, Glennie, Greenbush, Mikado, Curran, Barton City</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Crawford County</h3>
+          <p>Grayling, Lovells</p>
+        </div>
+        <div class="area-card reveal">
+          <h3>Montmorency County</h3>
+          <p>Lewiston, Atlanta</p>
+        </div>
+      </div>
+
+      <p class="area-note reveal">Don't see your town? You're probably still covered — and if you're outside Michigan entirely, that's fine too. Most of our work is done remotely. <a href="contact.html">Just ask.</a></p>
+    </div>
+  </section>
+
   <!-- ============ CTA ============ -->
   <section class="cta-band">
     <div class="container reveal">
@@ -358,6 +466,10 @@
             <li><a href="mailto:gator@helpmegator.com">gator@helpmegator.com</a></li>
             <li><a href="contact.html">Request a Quote</a></li>
           </ul>
+          <address class="footer-address">
+            Prescott, Michigan<br>
+            <a href="#service-area">See our service area</a>
+          </address>
         </div>
       </div>
       <div class="footer-bottom">
