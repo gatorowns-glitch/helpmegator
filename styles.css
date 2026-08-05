@@ -108,6 +108,7 @@ img { max-width: 100%; display: block; }
   transition: color .15s ease;
 }
 .nav-links a:hover { color: var(--green); }
+.nav-links a.current { color: var(--green); font-weight: 800; }
 .nav-links .btn { padding: 11px 24px; font-size: .95rem; }
 .nav-toggle {
   display: none;
@@ -777,6 +778,115 @@ img { max-width: 100%; display: block; }
 .area-note a { color: var(--green); font-weight: 700; text-decoration: none; }
 .area-note a:hover { text-decoration: underline; }
 
+/* ---------- Service area page ---------- */
+.area-hero {
+  background: linear-gradient(150deg, var(--navy) 0%, var(--navy-ink) 100%);
+  color: #fff;
+  padding: 80px 0 88px;
+}
+.area-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  max-width: 20ch;
+}
+.area-hero .lede {
+  color: var(--text-on-dark);
+  font-size: 1.12rem;
+  max-width: 62ch;
+  margin-bottom: 32px;
+}
+.area-hero .eyebrow { color: var(--green-bright); }
+
+.perk-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.perk-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px 34px;
+  box-shadow: var(--shadow-sm);
+}
+.perk-icon {
+  width: 60px; height: 60px;
+  border-radius: 16px;
+  background: rgba(47,158,68,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+  margin-bottom: 22px;
+}
+.perk-card h3 { color: var(--navy); font-size: 1.28rem; margin-bottom: 12px; }
+.perk-card p { color: var(--text-soft); font-size: 1rem; }
+.perk-note {
+  margin-top: 32px;
+  background: var(--cream);
+  border-left: 3px solid var(--green);
+  border-radius: var(--radius);
+  padding: 26px 30px;
+}
+.perk-note p { color: var(--text-soft); font-size: 1rem; }
+.perk-note strong { color: var(--navy); }
+
+.anywhere-band {
+  background: linear-gradient(120deg, var(--navy) 0%, #1d3253 100%);
+  border-radius: var(--radius-lg);
+  padding: 48px 52px;
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: center;
+  gap: 40px;
+  box-shadow: var(--shadow-md);
+}
+.anywhere-band .eyebrow { color: var(--green-bright); }
+.anywhere-band h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-bottom: 16px; }
+.anywhere-band p { color: var(--text-on-dark); margin-bottom: 28px; max-width: 58ch; }
+.anywhere-art img { max-height: 220px; margin: 0 auto; }
+
+/* ---------- Service area teaser (homepage) ---------- */
+.area-teaser { text-align: center; }
+.teaser-perks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 34px;
+  text-align: left;
+}
+.teaser-perk {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-sm);
+}
+.perk-icon-sm {
+  flex: 0 0 auto;
+  width: 46px; height: 46px;
+  border-radius: 13px;
+  background: rgba(47,158,68,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+.teaser-perk h3 { color: var(--navy); font-size: 1.05rem; margin-bottom: 6px; }
+.teaser-perk p { color: var(--text-soft); font-size: .93rem; }
+.teaser-counties {
+  color: var(--text-soft);
+  font-size: .95rem;
+  font-weight: 600;
+  margin-bottom: 26px;
+}
+
 /* ---------- Footer address ---------- */
 .footer-address {
   margin-top: 18px;
@@ -804,12 +914,17 @@ img { max-width: 100%; display: block; }
   .process-grid { grid-template-columns: 1fr 1fr; }
   .stat-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
   .area-grid { grid-template-columns: 1fr 1fr; }
+  .anywhere-band { grid-template-columns: 1fr; padding: 40px 34px; }
+  .anywhere-art { order: -1; }
+  .anywhere-art img { max-height: 180px; }
   .contact-wrap { grid-template-columns: 1fr; }
   .contact-info { position: static; }
   .footer-grid { grid-template-columns: 1fr; gap: 34px; }
 }
 
-@media (max-width: 720px) {
+/* Nav collapses earlier than the rest of the mobile layout: five links plus
+   the quote button wrap to a second row below ~860px. */
+@media (max-width: 860px) {
   .nav-links {
     position: absolute;
     top: 100%;
@@ -828,8 +943,13 @@ img { max-width: 100%; display: block; }
   .nav-links a { display: block; padding: 13px 0; font-size: 1.05rem; }
   .nav-links .btn { margin-top: 8px; justify-content: center; width: 100%; }
   .nav-toggle { display: block; }
+}
+
+@media (max-width: 720px) {
   .services-grid, .process-grid { grid-template-columns: 1fr; }
   .area-grid { grid-template-columns: 1fr; }
+  .perk-grid, .teaser-perks { grid-template-columns: 1fr; }
+  .area-hero { padding: 56px 0 64px; }
   .next-grid { grid-template-columns: 1fr; }
   .hosting-callout { padding: 32px 26px; }
   .callout-head { flex-direction: column; align-items: flex-start; gap: 20px; }
