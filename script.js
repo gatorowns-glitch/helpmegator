@@ -21,12 +21,19 @@ if (toggle && links) {
   });
 }
 
-// Show form error banner if redirected back with ?error=1
+// Show form error banner if redirected back with ?error=...
 var errBanner = document.getElementById('form-error');
-if (errBanner && new URLSearchParams(window.location.search).get('error') === '1') {
+if (errBanner && new URLSearchParams(window.location.search).has('error')) {
   errBanner.hidden = false;
   errBanner.scrollIntoView({ block: 'center' });
 }
+
+// Email links are put together here so address scrapers don't find them in the page
+document.querySelectorAll('a[data-mail]').forEach(function (a) {
+  var address = a.getAttribute('data-mail') + '@' + 'helpmegator.com';
+  a.href = 'mailto:' + address;
+  a.textContent = address;
+});
 
 // Scroll reveal
 var observer = new IntersectionObserver(function (entries) {
