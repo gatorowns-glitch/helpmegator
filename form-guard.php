@@ -128,6 +128,8 @@ function hmg_spam_reasons(array $f) {
         'white ?label', 'outsourc', 'virtual assistant', '(send|bring|get|deliver) you .{0,30}leads', '(quick|fast|instant|approved for) .{0,20}(loan|funding)', 'merchant cash',
         'casino', 'online betting', 'crypto(currency)? (invest|trad)', 'forex', 'dark ?(web|net)', 'viagra', 'cialis',
         't\.me\/', 'wa\.me\/', 'unsubscribe', 'opt[- ]out',
+        // Fake investors who think we remove alligators. A real wildlife company can still ask for a website.
+        'gator removal', 'family office', 'back(s|ing)? (local )?wildlife control',
     ];
     if (preg_match('/' . implode('|', $pitches) . '/i', $all)) {
         $why[] = 'reads like a sales pitch or scam';
